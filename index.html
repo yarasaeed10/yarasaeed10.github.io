@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>يارا المالكي – أعمالي</title>
+<meta name="description" content="يارا المالكي — طالبة ذكاء اصطناعي توليدي. مشاريعي وشهاداتي وطريقتي في البناء.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F3F8;overflow-x:hidden}
+a{color:inherit}a:hover{color:#7C6CF2}
+@keyframes pixIn{from{opacity:0;transform:scale(.2)}}
+@keyframes twinkle{50%{opacity:.25}}
+@keyframes slide{from{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.lift{transition:transform .25s,box-shadow .25s}.lift:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(38,35,64,.14)}
+.btn{transition:transform .15s}.btn:hover{transform:translateY(-2px)}
+@media (max-width: 640px){.pxname{grid-template-columns:repeat(22,11px)!important;gap:2px!important}.pxname>span{width:11px!important;height:11px!important}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+.settled [style*="pixIn"],.settled [style*="rise"]{animation:none!important}
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div dir="rtl" lang="ar" style="{{vars}} background: var(--bg); color: var(--ink); font-family: 'Readex Pro', system-ui, sans-serif; font-size: 17px; line-height: 1.75; transition: background .3s, color .3s">
+
+<header style="max-width: 1240px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 18px; justify-content: space-between; align-items: center">
+<a href="#top" aria-label="يارا المالكي، أعلى الصفحة" style="width: 54px; height: 54px; background: var(--ink); display: grid; grid-template-columns: repeat(5, 6px); gap: 2px; align-content: center; justify-content: center; text-decoration: none">
+<sc-for list="{{logo}}" as="l" hint-placeholder-count="0"><span style="width: 6px; height: 6px; background: {{l}}"></span></sc-for>
+</a>
+<nav aria-label="أقسام الصفحة" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px">
+<span aria-hidden="true" style="position: absolute; inset-inline: 6px; top: 50%; height: 1px; background: var(--line)"></span>
+<sc-for list="{{nav}}" as="n" hint-placeholder-count="5">
+<a href="{{n.href}}" onClick="{{n.pick}}" style="position: relative; display: inline-flex; align-items: center; gap: 9px; padding: 10px 4px; background: var(--bg); font-weight: {{n.weight}}; color: var(--ink); text-decoration: none"><span aria-hidden="true" style="width: 9px; height: 9px; box-sizing: border-box; border: 1.5px solid var(--ink); background: {{n.fill}}"></span>{{n.label}}</a>
+</sc-for>
+</nav>
+<div style="display: flex; gap: 8px; align-items: center">
+<button type="button" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}" style="width: 46px; height: 46px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18"></rect><path d="M12 3v18" ></path><rect x="12" y="3" width="9" height="18" fill="currentColor"></rect></svg></button>
+<a class="btn" href="#contact" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none"><span aria-hidden="true" style="width: 6px; height: 6px; background: var(--bg)"></span>تواصل معي</a>
+</div>
+</header>
+
+<section id="top" style="position: relative; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; inset: 0">
+<sc-for list="{{dots}}" as="d" hint-placeholder-count="0"><span style="position: absolute; left: {{d.x}}; top: {{d.y}}; width: {{d.s}}; height: {{d.s}}; background: var(--dot); animation: twinkle 4s {{d.delay}} infinite"></span></sc-for>
+</div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 72px 32px 56px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 999 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 18px; animation: rise .7s both">
+<p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: var(--muted)"><span aria-hidden="true" style="width: 8px; height: 8px; background: var(--accent)"></span>أهلًا، أنا</p>
+<h1 style="margin: 0; font-weight: 700; font-size: clamp(60px, 8.5vw, 116px); line-height: 1.05">يارا<br>المالكي</h1>
+<p style="margin: 0; display: flex; align-items: center; gap: 12px; font-size: 28px; font-weight: 500; color: var(--accent)">طالبة ذكاء اصطناعي توليدي<span aria-hidden="true" style="width: 10px; height: 10px; background: var(--accent)"></span></p>
+<p style="margin: 0; font-size: 20px; color: var(--soft); max-width: 580px">أحوّل المشاكل اليومية اللي تزعجنا لأدوات ذكاء اصطناعي بسيطة، من البيانات والنموذج لين الشاشة اللي يستخدمها الناس فعلًا.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
+<a class="btn" href="#work" style="padding: 14px 28px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none">شوف أعمالي</a>
+<a class="btn" href="https://www.linkedin.com/in/yara-almalki-10b495381" style="padding: 13px 27px; border: 1px solid var(--ink); background: var(--surface); color: var(--ink); font-weight: 600; text-decoration: none">لينكدإن</a>
+<a class="btn" href="https://github.com/yarasaeed10" style="padding: 13px 27px; border: 1px solid var(--ink); background: var(--surface); color: var(--ink); font-weight: 600; text-decoration: none">GitHub</a>
+</div>
+<p style="margin: 6px 0 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: var(--soft)"><span aria-hidden="true" style="width: 9px; height: 9px; background: #2F9E6A; animation: twinkle 2s infinite"></span>متاحة لفرص التدريب في الذكاء الاصطناعي التوليدي</p>
+</div>
+<div aria-hidden="true" style="flex: 1 1 420px; display: flex; justify-content: center">
+<div class="pxname" dir="ltr" style="display: grid; grid-template-columns: repeat(22, 17px); gap: 3px">
+<sc-for list="{{pixels}}" as="p" hint-placeholder-count="0"><span style="width: 17px; height: 17px; background: {{p.bg}}; animation: pixIn .45s {{p.delay}} backwards"></span></sc-for>
+</div>
+</div>
+</div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 40px">
+<div style="display: flex; flex-wrap: wrap; border: 1px solid var(--line); background: var(--surface)">
+<sc-for list="{{stats}}" as="s" hint-placeholder-count="4">
+<div style="flex: 1 1 200px; padding: 22px 26px; border-inline-start: 1px solid var(--line); display: flex; align-items: baseline; gap: 12px"><span style="font-size: 40px; font-weight: 700; line-height: 1">{{s.n}}</span><span style="color: var(--muted); font-weight: 500">{{s.t}}</span></div>
+</sc-for>
+</div>
+</div>
+<div aria-hidden="true" dir="ltr" style="overflow: hidden; border-block: 1px solid var(--line); padding: 14px 0; display: flex">
+<div dir="ltr" style="display: flex; gap: 40px; width: max-content; animation: slide 40s linear infinite">
+<sc-for list="{{tools}}" as="t" hint-placeholder-count="10"><span style="display: inline-flex; align-items: center; gap: 12px; font-weight: 600; color: var(--muted); white-space: nowrap"><span style="width: 7px; height: 7px; background: var(--accent)"></span>{{t}}</span></sc-for>
+</div>
+</div>
+</section>
+
+<section id="work" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; align-items: center; gap: 28px">
+<h2 style="margin: 0; font-size: 54px; font-weight: 700; line-height: 1.2">أعمالي</h2>
+<div aria-hidden="true" style="flex: 1; display: flex; align-items: center"><span style="flex: 3; height: 1px; background: var(--ink)"></span><span style="width: 6px; height: 6px; background: var(--ink)"></span><span style="flex: 2; height: 1px; background: var(--ink)"></span><span style="width: 9px; height: 9px; background: var(--ink)"></span><span style="flex: 2; height: 1px; background: var(--ink)"></span><span style="width: 6px; height: 6px; background: var(--ink)"></span><span style="flex: 1; height: 1px; background: var(--ink)"></span></div>
+</div>
+
+<article class="lift" style="display: flex; flex-wrap: wrap; border: 3px solid #7C6CF2; background: var(--surface)">
+<div style="flex: 2 1 340px; min-width: 0; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<div><h3 style="margin: 0; font-size: 36px; font-weight: 700; line-height: 1.3; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">مَعين<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #B45309; background: #FEF3C7; border: 1px solid #F2B33D; padding: 3px 12px; line-height: 1.6"><span aria-hidden="true" style="width: 7px; height: 7px; background: #D97706; animation: twinkle 2s infinite"></span>قيد التطوير</span></h3><div style="font-size: 17px; font-weight: 500; color: var(--muted)">رفيق مذاكرة لشرائح المحاضرات</div></div>
+<a class="btn" href="https://maeen-stepwise-study-buddy.lovable.app" aria-label="جرّب مَعين" style="flex: none; width: 48px; height: 48px; background: var(--ink); color: var(--bg); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M17 17L7 7M15 7H7v8"></path></svg></a>
+</div>
+<p style="margin: 0; font-size: 17px; color: var(--soft)">ترفع شرائح محاضرتك، ومَعين يشرحها لك جزء جزء باللهجة البسيطة وبأمثلة من الحياة، وبعد كل جزء يسألك سؤال قبل ما يكمّل. وجالسة أطوّره الحين بمزايا جديدة.</p>
+<dl style="margin: auto 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: grid; grid-template-columns: auto 1fr; gap: 6px 16px">
+<dt style="color: var(--muted); font-size: 15px">المنصة</dt><dd style="margin: 0; font-weight: 600">تطبيق ويب</dd>
+<dt style="color: var(--muted); font-size: 15px">النوع</dt><dd style="margin: 0; font-weight: 600">هاكاثون نمكّن 2026</dd>
+<dt style="color: var(--muted); font-size: 15px">دوري</dt><dd style="margin: 0; font-weight: 600">صاحبة الفكرة والبناء</dd>
+</dl>
+</div>
+<div style="flex: 3 1 480px; min-width: 0; background: #1B1838; color: #FFFFFF; padding: 36px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; color: #C4BCFF">01 — هاكاثون نمكّن للذكاء الاصطناعي</span>
+<span style="width: 52px; height: 4px; background: #9D90FF"></span>
+<div style="font-size: 36px; font-weight: 700; line-height: 1.3">ذاكر جزء جزء،<br><span style="background: #9D90FF; color: #1B1838; padding: 0 8px">مو مجرد تلخيص.</span></div>
+</div>
+<div aria-hidden="true" style="flex: none; width: 230px; border: 6px solid #2E2A55; border-radius: 26px; background: #F6F5FC; color: #1B1838; padding: 16px 14px; display: flex; flex-direction: column; gap: 10px; font-size: 12px; line-height: 1.6">
+<div style="display: flex; justify-content: space-between; align-items: center"><b style="font-size: 15px">مَعين</b><span style="color: #6B6785">الجزء 2 من 5</span></div>
+<div style="display: flex; gap: 4px"><span style="flex: 1; height: 4px; background: #7C6CF2"></span><span style="flex: 1; height: 4px; background: #7C6CF2"></span><span style="flex: 1; height: 4px; background: #DDD9F2"></span><span style="flex: 1; height: 4px; background: #DDD9F2"></span><span style="flex: 1; height: 4px; background: #DDD9F2"></span></div>
+<div style="background: #FFFFFF; border: 1px solid #E4E1F2; padding: 10px">خلّنا نفهمها ببساطة: الفكرة هنا إن…<div style="margin-top: 6px; height: 5px; background: #E4E1F2; width: 90%"></div><div style="margin-top: 4px; height: 5px; background: #E4E1F2; width: 70%"></div></div>
+<div style="background: #EEEBFF; padding: 10px"><b style="color: #5B4FD6">مثال من الحياة</b><div style="margin-top: 6px; height: 5px; background: #D6D0FA; width: 85%"></div></div>
+<div style="background: #1B1838; color: #FFFFFF; padding: 10px">سؤال سريع قبل ما نكمّل؟</div>
+<div style="display: flex; gap: 6px"><span style="flex: 1; border: 1px solid #7C6CF2; padding: 5px; text-align: center">الخيار أ</span><span style="flex: 1; border: 1px solid #7C6CF2; padding: 5px; text-align: center">الخيار ب</span></div>
+</div>
+</div>
+</article>
+
+<article class="lift" style="display: flex; flex-wrap: wrap; border: 3px solid #E4572E; background: var(--surface)">
+<div style="flex: 2 1 340px; min-width: 0; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<div><h3 style="margin: 0; font-size: 36px; font-weight: 700; line-height: 1.3">نظام ترشيح المطاعم الذكي</h3><div style="font-size: 17px; font-weight: 500; color: var(--muted)">ترشيحات مبنية على RAG</div></div>
+<a class="btn" href="https://github.com/yarasaeed10/smart-restaurant-recommender" aria-label="نظام ترشيح المطاعم على GitHub" style="flex: none; width: 48px; height: 48px; background: var(--ink); color: var(--bg); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M17 17L7 7M15 7H7v8"></path></svg></a>
+</div>
+<p style="margin: 0; font-size: 17px; color: var(--soft)">بنينا كفريق من خمس طالبات نظام بـ LangChain يرشّح المطاعم من طلبات مكتوبة بلغة طبيعية. كنت مسؤولة عن جهة البيانات: الداتا، والـ Embeddings، وقاعدة Chroma، والـ Retriever.</p>
+<dl style="margin: auto 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: grid; grid-template-columns: auto 1fr; gap: 6px 16px">
+<dt style="color: var(--muted); font-size: 15px">المنصة</dt><dd style="margin: 0; font-weight: 600">تطبيق Streamlit</dd>
+<dt style="color: var(--muted); font-size: 15px">النوع</dt><dd style="margin: 0; font-weight: 600">مشروع جامعي · فريق من 5</dd>
+<dt style="color: var(--muted); font-size: 15px">دوري</dt><dd style="margin: 0; font-weight: 600">البيانات والاسترجاع</dd>
+</dl>
+</div>
+<div style="flex: 3 1 480px; min-width: 0; background: #2A1610; color: #FFFFFF; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px; justify-content: center">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px"><span style="font-size: 13px; color: #FFB49A">02 — مشروع جامعي · LangChain</span><span style="width: 52px; height: 4px; background: #FF7A50"></span></div>
+<div style="font-size: 34px; font-weight: 700; line-height: 1.3">اطلب بكلامك، <span style="background: #FF7A50; color: #2A1610; padding: 0 8px">نلقى لك المكان.</span></div>
+<div aria-hidden="true" style="background: #FFF8F4; color: #2A1610; border: 1px solid #5A3226; font-size: 13px">
+<div style="display: flex; gap: 6px; padding: 8px 10px; border-bottom: 1px solid #F0DDD3"><span style="width: 8px; height: 8px; background: #E4572E"></span><span style="width: 8px; height: 8px; background: #F2B33D"></span><span style="width: 8px; height: 8px; background: #2F9E6A"></span></div>
+<div style="padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="border: 1.5px solid #E4572E; padding: 8px 12px; display: flex; justify-content: space-between"><span>أبغى مطعم هادي للعائلة في جدة</span><b style="color: #E4572E">←</b></div>
+<sc-for list="{{results}}" as="r" hint-placeholder-count="3">
+<div style="display: flex; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px dashed #F0DDD3"><span style="width: 34px; height: 34px; background: {{r}}"></span><div style="flex: 1; display: flex; flex-direction: column; gap: 5px"><span style="height: 6px; width: 55%; background: #E9D5CB"></span><span style="height: 5px; width: 35%; background: #F3E6DF"></span></div><span style="font-size: 11px; border: 1px solid #E4572E; color: #B6401C; padding: 1px 8px">عائلي</span><span style="font-size: 11px; border: 1px solid #E4572E; color: #B6401C; padding: 1px 8px">هادي</span></div>
+</sc-for>
+</div>
+</div>
+</div>
+</article>
+
+<h3 style="margin: 20px 0 0; font-size: 30px; font-weight: 700; display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="width: 10px; height: 10px; background: var(--accent)"></span>مشاريع ثانية</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<sc-for list="{{more}}" as="o" hint-placeholder-count="3">
+<div class="lift" style="flex: 1 1 320px; min-width: 0; background: var(--surface); border: 1px solid var(--line); box-sizing: border-box; display: flex; flex-direction: column">
+<div aria-hidden="true" style="height: 120px; background: {{o.dark}}; display: flex; align-items: center; justify-content: center"><div style="display: grid; grid-template-columns: repeat(9, 9px); gap: 3px"><sc-for list="{{o.icon}}" as="c" hint-placeholder-count="0"><span style="width: 9px; height: 9px; background: {{c}}"></span></sc-for></div></div>
+<div style="padding: 24px 26px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<span style="font-size: 14px; font-weight: 500; color: var(--muted)">{{o.kicker}}</span>
+<div style="font-size: 24px; font-weight: 700; line-height: 1.35">{{o.name}}</div>
+<p style="margin: 0; color: var(--soft)">{{o.desc}}</p>
+<sc-if value="{{o.hasLink}}" hint-placeholder-val="{{ false }}"><a href="{{o.link}}" style="margin-top: auto; padding: 8px 0; font-weight: 600; display: inline-flex; gap: 8px; align-items: center">{{o.linkLabel}}<span aria-hidden="true" style="width: 6px; height: 6px; background: currentColor"></span></a></sc-if>
+<sc-if value="{{o.soon}}" hint-placeholder-val="{{ false }}"><span style="margin-top: auto; padding: 8px 0; font-weight: 600; color: var(--muted)">التفاصيل قريبًا</span></sc-if>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section id="method" style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 96px; display: flex; flex-direction: column; gap: 40px">
+<div>
+<div style="display: flex; align-items: center; gap: 28px">
+<h2 style="margin: 0; font-size: 54px; font-weight: 700; line-height: 1.2">طريقتي</h2>
+<div aria-hidden="true" style="flex: 1; display: flex; align-items: center"><span style="flex: 2; height: 1px; background: var(--ink)"></span><span style="width: 9px; height: 9px; background: var(--ink)"></span><span style="flex: 3; height: 1px; background: var(--ink)"></span><span style="width: 6px; height: 6px; background: var(--ink)"></span><span style="flex: 1; height: 1px; background: var(--ink)"></span></div>
+</div>
+<p style="margin: 8px 0 0; font-size: 19px; color: var(--muted)">كل خطوة معها مشروع طبّقتها فيه.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px 0">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+<div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center"><span style="flex: none; width: 44px; height: 44px; box-sizing: border-box; border: 1.5px solid var(--ink); background: {{s.box}}; color: {{s.boxInk}}; display: flex; align-items: center; justify-content: center; font-weight: 700">{{s.n}}</span><span style="flex: 1; height: 1.5px; background: {{s.lineColor}}"></span></div>
+<div style="padding-inline-end: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="font-size: 23px; font-weight: 700; line-height: 1.35">{{s.title}}</div>
+<p style="margin: 0; color: var(--soft)">{{s.text}}</p>
+<a class="lift" href="#work" style="margin-top: auto; border: 1px solid var(--line); background: var(--surface); padding: 14px 16px; text-decoration: none; display: flex; flex-direction: column; gap: 4px"><b style="font-size: 16px">{{s.proof}}</b><span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted)"><span style="width: 6px; height: 6px; background: var(--muted)"></span>{{s.project}}</span></a>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section id="about" style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 96px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; align-items: center; gap: 28px">
+<h2 style="margin: 0; font-size: 54px; font-weight: 700; line-height: 1.2">عني</h2>
+<div aria-hidden="true" style="flex: 1; display: flex; align-items: center"><span style="flex: 1; height: 1px; background: var(--ink)"></span><span style="width: 6px; height: 6px; background: var(--ink)"></span><span style="flex: 2; height: 1px; background: var(--ink)"></span><span style="width: 9px; height: 9px; background: var(--ink)"></span><span style="flex: 3; height: 1px; background: var(--ink)"></span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 3 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 28px; font-weight: 700; line-height: 1.55">أنا #يارا، طالبة ذكاء اصطناعي توليدي في جامعة الأمير مساعد بن عبدالرحمن، وساكنة في جدة.</p>
+<p style="margin: 0; font-size: 19px; color: var(--soft)">أحب الأفكار اللي تبدأ من مشكلة حقيقية، سواء كانت مشكلتي أو مشكلة مدينتي، وأحب أفهم كل جزء أبنيه: من البيانات والنموذج لين الواجهة.</p>
+<p style="margin: 0; font-size: 19px; color: var(--soft)">أتعلّم أكثر شي لما أبني بنفسي، عشان كذا أغلب اللي أعرفه جاني من الهاكاثونات والمشاريع الجماعية. وحاليًا أدوّر على فرصة تدريب في الذكاء الاصطناعي التوليدي.</p>
+</div>
+<div aria-hidden="true" style="flex: 2 1 300px; display: flex; justify-content: center">
+<div style="width: 340px; max-width: 100%; aspect-ratio: 1; background: #1B1838; display: grid; grid-template-columns: repeat(17, minmax(0, 1fr)); gap: 2px; padding: 10px; box-sizing: border-box">
+<sc-for list="{{mosaic}}" as="m" hint-placeholder-count="0"><span style="aspect-ratio: 1; background: {{m}}"></span></sc-for>
+</div>
+</div>
+</div>
+<div>
+<h3 style="margin: 0 0 18px; font-size: 26px; font-weight: 700">المسار</h3>
+<div style="display: flex; flex-wrap: wrap; border-top: 1px solid var(--line)">
+<sc-for list="{{years}}" as="y" hint-placeholder-count="2">
+<div style="flex: 1 1 340px; min-width: 0; position: relative; padding: 28px 0 0; padding-inline-end: 32px">
+<span aria-hidden="true" style="position: absolute; top: -5px; inset-inline-start: 0; width: 9px; height: 9px; background: var(--ink)"></span>
+<div style="font-size: 44px; font-weight: 700; color: var(--faint); line-height: 1.2">{{y.year}}</div>
+<ul style="margin: 14px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{y.items}}" as="i" hint-placeholder-count="3"><li style="display: flex; gap: 12px; align-items: baseline; color: var(--soft)"><span aria-hidden="true" style="flex: none; width: 7px; height: 7px; background: var(--accent); transform: translateY(-2px)"></span>{{i}}</li></sc-for>
+</ul>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="achievements" style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 110px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; align-items: center; gap: 28px">
+<h2 style="margin: 0; font-size: 54px; font-weight: 700; line-height: 1.2">إنجازاتي</h2>
+<div aria-hidden="true" style="flex: 1; display: flex; align-items: center"><span style="flex: 2; height: 1px; background: var(--ink)"></span><span style="width: 6px; height: 6px; background: var(--ink)"></span><span style="flex: 1; height: 1px; background: var(--ink)"></span><span style="width: 9px; height: 9px; background: var(--ink)"></span><span style="flex: 3; height: 1px; background: var(--ink)"></span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<ul style="flex: 1 1 420px; min-width: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ink)">
+<sc-for list="{{certs}}" as="c" hint-placeholder-count="6">
+<li><button type="button" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="width: 100%; text-align: start; background: none; border: none; border-bottom: 1px solid var(--line); padding: 16px 0; cursor: pointer; font: inherit; color: var(--ink); display: flex; gap: 14px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; margin-top: 9px; width: 11px; height: 11px; box-sizing: border-box; border: 1.5px solid var(--ink); background: {{c.fill}}"></span>
+<span style="display: flex; flex-direction: column"><b style="font-size: 19px; color: {{c.color}}">{{c.title}}</b><span style="font-size: 15px; color: var(--muted)">{{c.by}} ■ {{c.note}}</span></span>
+</button></li>
+</sc-for>
+</ul>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 22px">
+<div style="position: relative; width: 440px; max-width: 100%; height: 360px">
+<span style="position: absolute; inset: 0 70px 70px 0; border: 1px solid var(--ink); background: var(--surface)"></span>
+<span style="position: absolute; inset: 14px 56px 56px 14px; border: 1px solid var(--ink); background: var(--surface)"></span>
+<span style="position: absolute; inset: 28px 42px 42px 28px; border: 1px solid var(--ink); background: var(--surface)"></span>
+<span style="position: absolute; inset: 42px 28px 28px 42px; border: 1px solid var(--ink); background: var(--surface)"></span>
+<div style="position: absolute; inset: 56px 14px 14px 56px; border: 1.5px solid var(--ink); background: #FFFFFF; color: #262340; padding: 6px; box-sizing: border-box">
+<sc-if value="{{selHasImg}}" hint-placeholder-val="{{ true }}"><img src="{{sel.img}}" alt="{{sel.title}}" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{selNoImg}}" hint-placeholder-val="{{ false }}">
+<div style="height: 100%; border: 3px solid {{sel.color}}; box-sizing: border-box; padding: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center">
+<span style="font-size: 12px; color: #6B6785">{{sel.by}}</span>
+<b style="font-size: 19px; line-height: 1.45">{{sel.title}}</b>
+<span style="width: 40px; height: 3px; background: {{sel.color}}"></span>
+<span style="font-size: 13px; color: #3B3857">يارا سعيد المالكي</span>
+</div>
+</sc-if>
+</div>
+</div>
+<sc-if value="{{selHasImg}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn" onClick="{{openView}}" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; border: 1px solid var(--ink); background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer"><span aria-hidden="true" style="width: 6px; height: 6px; background: var(--ink)"></span>عرض الشهادة</button></sc-if>
+</div>
+</div>
+<sc-if value="{{viewing}}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-label="{{sel.title}}" style="position: fixed; inset: 0; z-index: 50; background: rgba(13,11,31,.86); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px; box-sizing: border-box">
+<img src="{{sel.img}}" alt="{{sel.title}}" style="max-width: min(1000px, 100%); max-height: 78vh; object-fit: contain; background: #FFFFFF; box-shadow: 0 20px 60px rgba(0,0,0,.4)">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; color: #FFFFFF"><b style="font-size: 18px">{{sel.title}}</b><button type="button" onClick="{{closeView}}" style="padding: 10px 22px; background: #FFFFFF; color: #1B1838; border: none; font: inherit; font-weight: 600; cursor: pointer">إغلاق</button></div>
+</div>
+</sc-if>
+</section>
+
+<section id="contact" style="position: relative; overflow: hidden; background: var(--band); color: #FFFFFF">
+<div aria-hidden="true" style="position: absolute; inset: 0">
+<sc-for list="{{dots}}" as="d" hint-placeholder-count="0"><span style="position: absolute; left: {{d.y}}; top: {{d.x}}; width: {{d.s}}; height: {{d.s}}; background: #5A5585; animation: twinkle 3s {{d.delay}} infinite"></span></sc-for>
+</div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 120px 32px 48px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center">
+<h2 style="margin: 0; font-size: clamp(42px, 6vw, 78px); font-weight: 700; line-height: 1.35">من فكرة بسيطة،<br>لـ <span style="background: #B8B0FF; color: #1B1838; padding: 0 14px">#أداة_ذكية</span></h2>
+<p style="margin: 0; font-size: 20px; color: #D6D3E6">عندك فرصة تدريب أو مشروع؟ خلنا نتكلم.</p>
+<a class="btn" href="mailto:yarasal4507@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; padding: 15px 30px; background: #FFFFFF; color: #1B1838; font-weight: 600; text-decoration: none"><span aria-hidden="true" style="width: 6px; height: 6px; background: #1B1838"></span>راسليني</a>
+<div style="display: flex; gap: 10px">
+<a class="btn" href="https://www.linkedin.com/in/yara-almalki-10b495381" aria-label="لينكدإن" style="width: 48px; height: 48px; border: 1px solid #5A5585; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18"></rect><path d="M8 10v7M8 7v.5M12 17v-7M12 13c0-2 1.5-3 3-3s2 1 2 3v4"></path></svg></a>
+<a class="btn" href="https://github.com/yarasaeed10" aria-label="GitHub" style="width: 48px; height: 48px; border: 1px solid #5A5585; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 2.8 5.6 3.1 5.6 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path></svg></a>
+<a class="btn" href="mailto:yarasal4507@gmail.com" aria-label="الإيميل" style="width: 48px; height: 48px; border: 1px solid #5A5585; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14"></rect><path d="M3 6l9 7 9-7"></path></svg></a>
+
+</div>
+<p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; color: #D6D3E6"><span dir="ltr">yarasal4507@gmail.com</span></p>
+<p style="margin: 40px 0 0; font-size: 14px; color: #A9A5C4">© 2026 يارا سعيد المالكي · جدة، السعودية</p>
+</div>
+</section>
+
+</div>
+</template>
+<script>
+class DCLogic { constructor(p) { this.props = p || {}; this.state = {}; } setState(o) { Object.assign(this.state, o); render(); } }
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { dark: false, active: 'work', cert: 0, view: false }; }
+  renderVals() {
+    const dark = this.state.dark;
+    const vars = dark
+      ? '--bg:#14122A;--surface:#1D1A38;--ink:#EEEDF7;--muted:#A9A5C4;--soft:#CFCCE3;--line:#36325C;--accent:#9D90FF;--dot:#3A3660;--band:#0B0A1C;--faint:#77739F;'
+      : '--bg:#F4F3F8;--surface:#FFFFFF;--ink:#262340;--muted:#5E5A78;--soft:#3B3857;--line:#DCD9E6;--accent:#5B4FD6;--dot:#C9C5D9;--band:#262340;--faint:#8A86A6;';
+    const ink = dark ? '#EEEDF7' : '#262340';
+    const acc = dark ? '#9D90FF' : '#5B4FD6';
+    const NAME = ['##..........##........', '##..........##........', '##..........##........', '##..........##........', '##..........##........', '##..........##......##', '##.....##...##......##', '##.....##...##......##', '##.....##...##......##', '##.....##...##......##', '##.....##...##########', '##.....##...##########', '...######.............', '...######.....**.**...'];
+    const pixels = [];
+    NAME.forEach((r, y) => r.split('').forEach((c, x) => pixels.push({ bg: c === '#' ? ink : c === '*' ? acc : 'transparent', delay: ((21 - x) * 45 + y * 12) + 'ms' })));
+    const L = ['.....', '#...#', '#.#.#', '#####', '..#.#'];
+    const logo = []; L.forEach((r) => r.split('').forEach((c) => logo.push(c === '#' ? (dark ? '#14122A' : '#FFFFFF') : 'transparent')));
+    const dots = [];
+    for (let i = 0; i < 50; i++) dots.push({ x: ((i * 73) % 97) + '%', y: ((i * 41) % 89) + '%', s: (i % 5 === 0 ? 5 : 3) + 'px', delay: ((i * 370) % 4000) + 'ms' });
+    const navItems = [['work', 'أعمالي'], ['method', 'طريقتي'], ['about', 'عني'], ['achievements', 'إنجازاتي'], ['contact', 'تواصل']];
+    const nav = navItems.map(([id, label]) => ({ href: '#' + id, label, fill: this.state.active === id ? ink : 'transparent', weight: this.state.active === id ? 700 : 500, pick: () => this.setState({ active: id }) }));
+    const tools0 = ['LangChain', 'RAG', 'Chroma', 'OpenAI API', 'Hugging Face', 'Python', 'Streamlit', 'Laravel', 'SQLite', 'Figma', 'Lovable', 'Git & GitHub', 'Google Colab', 'Prompt Engineering'];
+    const pix = (c, rows) => { const o = []; rows.forEach((r) => r.split('').forEach((ch) => o.push(ch === '#' ? c : ch === '+' ? '#FFFFFF' : 'transparent'))); return o; };
+    const B = (id) => 'certs/' + ({'ad8bf7c45db416005f01c43b35d5c89d':'sdaia','76f5336355800e4d5cb152f0c5fe468f':'aws','7591349b82d808a4d4a4d0e5135055a2':'namkn','7f4316f00dd1a1c0d47833c34bb91bbc':'tarmiz','da619852b735c1c926a0c3fc0fcfe66e':'eng2','31db0538066b43f4fb58bd3ac8dd3b1c':'eng3','fb95b0e693c4fdf78b7aecd5d91d3c52':'efa'})[id] + '.jpg';
+    const certData = [
+      { title: 'بناء أنظمة وكلاء الذكاء الاصطناعي', by: 'سدايا', note: 'شهادة حضور · مارس 2026', color: '#5B4FD6', img: B('ad8bf7c45db416005f01c43b35d5c89d') },
+      { title: 'مسار AWS Certified AI Practitioner', by: 'وزارة الاتصالات · الأكاديمية السعودية الرقمية · AWS', note: 'شهادة إتمام مسار تعليمي', color: '#D97706', img: B('76f5336355800e4d5cb152f0c5fe468f') },
+      { title: 'هاكاثون نمكّن للذكاء الاصطناعي', by: 'نُمكّن', note: '6 أيام مكثّفة · ديسمبر 2026 — بنيت فيه مَعين', color: '#C2410C', img: B('7591349b82d808a4d4a4d0e5135055a2') },
+      { title: 'مدخل إلى تصميم واجهات وتجربة المستخدم', by: 'جمعية ترميز', note: '8 أيام · 16 ساعة · نوفمبر 2026', color: '#0F9D8A', img: B('7f4316f00dd1a1c0d47833c34bb91bbc') },
+      { title: 'برنامج AI Pioneers من IBM', by: 'IBM · EYouth', note: 'الوكلاء والنماذج اللغوية الكبيرة', color: '#1F6FEB', img: '' },
+      { title: 'اللغة الإنجليزية — المستوى الثاني', by: 'معهد جودة بلس · التدريب التقني والمهني', note: '40 ساعة حضوري', color: '#0E7490', img: B('da619852b735c1c926a0c3fc0fcfe66e') },
+      { title: 'اللغة الإنجليزية — المستوى الثالث', by: 'معهد جودة بلس · التدريب التقني والمهني', note: '40 ساعة حضوري', color: '#0E7490', img: B('31db0538066b43f4fb58bd3ac8dd3b1c') },
+      { title: 'برنامج English For All', by: 'English Academies', note: 'شهادة مشاركة · 6 شهور أونلاين', color: '#B45309', img: B('fb95b0e693c4fdf78b7aecd5d91d3c52') }
+    ];
+    const certs = certData.map((c, i) => ({ ...c, on: String(this.state.cert === i), fill: this.state.cert === i ? acc : 'transparent', color: this.state.cert === i ? acc : ink, pick: () => this.setState({ cert: i }) }));
+    const mosaic = [];
+    for (let y = 0; y < 17; y++) for (let x = 0; x < 17; x++) {
+      const d = Math.hypot(x - 8, y - 8), n = ((x * 7 + y * 13) % 10) / 10;
+      const inY = (y < 7 && Math.abs((x - 8) - (y < 7 ? (x < 8 ? -(7 - y) : (7 - y)) : 0)) < 1.2) || (y >= 6 && y < 15 && x >= 7 && x <= 9);
+      mosaic.push(inY ? '#FFFFFF' : d < 5 + n * 3 ? (n > .5 ? '#7C6CF2' : '#5B4FD6') : n > .7 ? '#3A3570' : 'transparent');
+    }
+    return {
+      vars, logo, pixels, dots, nav, certs, mosaic,
+      toggleTheme: () => this.setState({ dark: !dark }),
+      themeLabel: dark ? 'بدّل للوضع الفاتح' : 'بدّل للوضع الداكن',
+      stats: [{ n: '4', t: 'مشاريع' }, { n: '8', t: 'شهادات' }, { n: '1', t: 'هاكاثون' }, { n: '2027', t: 'تخرّج متوقع' }],
+      tools: tools0.concat(tools0),
+      results: ['#E4572E', '#F2B33D', '#2F9E6A'],
+      more: [
+        { kicker: 'مشروع جامعي · Hugging Face', dark: '#12301F', icon: pix('#4ADE80', ['.........', '.#.....#.', '.........', '.........', '.#.....#.', '..#####..', '.........']), name: 'محلل مشاعر تقييمات الخدمات', desc: 'يصنّف تقييمات العملاء للخدمات حسب المشاعر باستخدام نماذج Transformers جاهزة. مشروع جماعي.', hasLink: false, soon: false },
+        { kicker: 'تجربة المستخدم · فريق', dark: '#3A2108', icon: pix('#FBBF24', ['...###...', '..#####..', '.##+.+##.', '.#######.', '.##...##.', '..#####..', '...###...']), name: 'LAST CALL', desc: 'صممناه في Figma وبعدين بنيناه على Lovable، وعليه أخذت شهادة ترميز في تجربة المستخدم.', hasLink: true, link: 'https://lastcall-donut.lovable.app', linkLabel: 'زور الموقع', soon: false },
+      ],
+      steps: [
+        { n: '1', title: 'أبدأ من مشكلة حقيقية', text: 'أبدأ بشي يزعج الناس فعلًا، وغالبًا يزعجني أنا قبلهم.', proof: 'مشكلتين في المذاكرة صارت تطبيق', project: 'مَعين' },
+        { n: '2', title: 'أصمم قبل ما أبرمج', text: 'أرسم المسار والشاشات أول، عشان يكون البناء واضح الهدف.', proof: 'Figma أول، بعدين البناء', project: 'LAST CALL' },
+        { n: '3', title: 'أتقن جزئي في الفريق', text: 'في الفريق آخذ جزء واضح وأخليه متين لباقي الفريق.', proof: 'البيانات والاسترجاع كاملة', project: 'نظام ترشيح المطاعم' },
+        { n: '4', title: 'أطلقه عشان الناس تجربه', text: 'الفكرة تحسب لما تكون شغّالة وأحد يقدر يستخدمها.', proof: 'منشور وتقدر تجربه الحين', project: 'مَعين' }
+      ].map((s, i, a) => ({ ...s, box: i === a.length - 1 ? 'transparent' : ink, boxInk: i === a.length - 1 ? ink : (dark ? '#14122A' : '#FFFFFF'), lineColor: i === a.length - 1 ? 'transparent' : ink })),
+      years: [
+        { year: '2025', items: ['بدأت دبلوم الذكاء الاصطناعي التوليدي في جامعة الأمير مساعد بن عبدالرحمن'] },
+        { year: '2026', items: ['أنهيت برنامج AI Pioneers من IBM، وبرنامج وكلاء الذكاء الاصطناعي مع سدايا', 'أنهيت مسار AWS Certified AI Practitioner التعليمي', 'بنيت مع فريقي نظام ترشيح المطاعم ومحلل المشاعر', 'صممت LAST CALL في برنامج ترميز لتجربة المستخدم', 'بنيت مَعين وأنهيت هاكاثون نمكّن، وجالسة أطوّره', 'انضميت للمجلس الطلابي الاتحادي (SCC)'] }
+      ],
+      sel: certData[this.state.cert], selHasImg: !!certData[this.state.cert].img, selNoImg: !certData[this.state.cert].img, viewing: this.state.view && !!certData[this.state.cert].img, openView: () => this.setState({ view: true }), closeView: () => this.setState({ view: false })
+    };
+  }
+}
+
+const comp = new Component({});
+const tplEl = document.getElementById('tpl');
+function look(path, scope) {
+  path = path.trim();
+  if (path === 'true') return true; if (path === 'false') return false;
+  const parts = path.split('.'); let v = scope[parts[0]];
+  for (let i = 1; i < parts.length && v != null; i++) v = v[parts[i]];
+  return v;
+}
+const HOLE = /\{\{\s*([^}]+?)\s*\}\}/g;
+function interp(str, scope) { return str.replace(HOLE, (m, p) => { const v = look(p, scope); return v == null ? '' : String(v); }); }
+function build(node, scope, out) {
+  if (node.nodeType === 3) { out.appendChild(document.createTextNode(interp(node.nodeValue, scope))); return; }
+  if (node.nodeType !== 1) return;
+  const tag = node.tagName.toLowerCase();
+  if (tag === 'sc-for') {
+    const list = look(node.getAttribute('list').replace(/[{}]/g, ''), scope) || [];
+    const as = node.getAttribute('as');
+    list.forEach((item, i) => { const sc = Object.assign({}, scope, { [as]: item, $index: i }); node.childNodes.forEach((c) => build(c, sc, out)); });
+    return;
+  }
+  if (tag === 'sc-if') {
+    if (look(node.getAttribute('value').replace(/[{}]/g, ''), scope)) node.childNodes.forEach((c) => build(c, scope, out));
+    return;
+  }
+  const el = node.namespaceURI === 'http://www.w3.org/2000/svg' ? document.createElementNS(node.namespaceURI, node.tagName) : document.createElement(node.tagName);
+  for (const a of node.attributes) {
+    if (a.name.startsWith('hint-')) continue;
+    const whole = a.value.match(/^\{\{\s*([^}]+?)\s*\}\}$/);
+    if (/^on/i.test(a.name) && whole) { const fn = look(whole[1], scope); if (typeof fn === 'function') el.addEventListener(a.name.slice(2).toLowerCase(), fn); continue; }
+    el.setAttribute(a.name, interp(a.value, scope));
+  }
+  node.childNodes.forEach((c) => build(c, scope, el));
+  out.appendChild(el);
+}
+let first = true;
+function render() {
+  const vals = comp.renderVals();
+  const frag = document.createDocumentFragment();
+  tplEl.content.childNodes.forEach((c) => build(c, vals, frag));
+  const app = document.getElementById('app');
+  app.replaceChildren(frag);
+  if (!first) app.classList.add('settled');
+  first = false;
+  document.body.style.background = comp.state.dark ? '#14122A' : '#F4F3F8';
+}
+render();
+</script>
+</body>
+</html>
