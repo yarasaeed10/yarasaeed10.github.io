@@ -13,7 +13,7 @@ const T = {
     ab_eyebrow: 'About', ab_title: 'A little about me',
     ab_big: "I'm Yara — a Generative AI student at Prince Musaid bin Abdulrahman University, based in Jeddah.",
     ab_p1: "I love ideas that start from a real problem — mine, or my city's — and I like to understand every part of what I build: the data, the model and the interface.",
-    ab_p2: 'I learn best by building, so most of what I know comes from hackathons and team projects. Right now I’m developing Maeen and looking for a Generative AI internship.',
+    ab_p2: 'I learn best by building, so most of what I know comes from hackathons and team projects. Right now I’m looking for a Generative AI internship.',
     ce_eyebrow: 'Achievements', ce_title: 'Certificates', ce_intro: 'Tap any certificate to view it in full.',
     co_eyebrow: 'Contact', co_t1: 'From a simple idea', co_t2: 'to a smart tool.', co_p: 'Have an internship, a project or a hackathon in mind? I’d love to hear from you.', co_btn: 'Email me',
     foot: '© 2026 Yara Saeed Al-Malki', foot2: 'Jeddah, Saudi Arabia',
@@ -32,7 +32,7 @@ const T = {
     ab_eyebrow: 'عني', ab_title: 'شوي عني',
     ab_big: 'أنا يارا، طالبة ذكاء اصطناعي توليدي في جامعة الأمير مساعد بن عبدالرحمن، وساكنة في جدة.',
     ab_p1: 'أحب الأفكار اللي تبدأ من مشكلة حقيقية، سواء كانت مشكلتي أو مشكلة مدينتي، وأحب أفهم كل جزء أبنيه: البيانات والنموذج والواجهة.',
-    ab_p2: 'أتعلّم أكثر شي لما أبني بنفسي، عشان كذا أغلب اللي أعرفه جاني من الهاكاثونات والمشاريع الجماعية. وحاليًا أطوّر مَعين وأدوّر على فرصة تدريب في الذكاء الاصطناعي التوليدي.',
+    ab_p2: 'أتعلّم أكثر شي لما أبني بنفسي، عشان كذا أغلب اللي أعرفه جاني من الهاكاثونات والمشاريع الجماعية. وحاليًا أدوّر على فرصة تدريب في الذكاء الاصطناعي التوليدي.',
     ce_eyebrow: 'إنجازاتي', ce_title: 'شهاداتي', ce_intro: 'اضغط على أي شهادة عشان تشوفها كاملة.',
     co_eyebrow: 'تواصل', co_t1: 'من فكرة بسيطة،', co_t2: 'لأداة ذكية.', co_p: 'عندك فرصة تدريب أو مشروع أو هاكاثون؟ يسعدني أسمع منك.', co_btn: 'راسلني',
     foot: '© 2026 يارا سعيد المالكي', foot2: 'جدة، السعودية',
@@ -43,9 +43,9 @@ const T = {
 const TOOLS = ['LangChain', 'RAG', 'Chroma', 'OpenAI API', 'Hugging Face', 'Python', 'Streamlit', 'Laravel', 'SQLite', 'Figma', 'Lovable', 'Git & GitHub', 'Google Colab', 'Prompt Engineering'];
 
 const PROJECTS = [
-  { id: 'maeen', wide: true, dev: true, link: 'https://maeen-stepwise-study-buddy.lovable.app', stack: ['LLM API', 'Lovable', 'Prompting'],
-    en: { name: 'Maeen', sub: 'A study buddy for lecture slides', desc: 'Upload your slides and Maeen explains them part by part, in simple dialect with real-life examples — then asks you a question before moving on. Built at the Namkn AI Hackathon, and I’m developing it further now.', meta: [['Platform', 'Web app'], ['Type', 'Namkn AI Hackathon 2026'], ['My role', 'Idea & builder']], cta: 'Try Maeen' },
-    ar: { name: 'مَعين', sub: 'رفيق مذاكرة لشرائح المحاضرات', desc: 'ترفع شرائح محاضرتك، ومَعين يشرحها لك جزء جزء باللهجة البسيطة وبأمثلة من الحياة، وبعد كل جزء يسألك سؤال قبل ما يكمّل. بنيته في هاكاثون نمكّن، وجالسة أطوّره الحين.', meta: [['المنصة', 'تطبيق ويب'], ['النوع', 'هاكاثون نمكّن 2026'], ['دوري', 'صاحبة الفكرة والبناء']], cta: 'جرّب مَعين' } },
+  { id: 'maeen', wide: true, link: 'https://maeen-stepwise-study-buddy.lovable.app', stack: ['LLM API', 'Lovable', 'Prompting'],
+    en: { name: 'Maeen', sub: 'A study buddy for lecture slides', desc: 'Upload your slides and Maeen explains them part by part, in simple dialect with real-life examples — then asks you a question before moving on. Built at the Namkn AI Hackathon.', meta: [['Platform', 'Web app'], ['Type', 'Namkn AI Hackathon 2026'], ['My role', 'Idea & builder']], cta: 'Try Maeen' },
+    ar: { name: 'مَعين', sub: 'رفيق مذاكرة لشرائح المحاضرات', desc: 'ترفع شرائح محاضرتك، ومَعين يشرحها لك جزء جزء باللهجة البسيطة وبأمثلة من الحياة، وبعد كل جزء يسألك سؤال قبل ما يكمّل. بنيته في هاكاثون نمكّن.', meta: [['المنصة', 'تطبيق ويب'], ['النوع', 'هاكاثون نمكّن 2026'], ['دوري', 'صاحبة الفكرة والبناء']], cta: 'جرّب مَعين' } },
   { id: 'rest', wide: true, link: 'https://github.com/yarasaeed10/smart-restaurant-recommender', stack: ['LangChain', 'Chroma', 'OpenAI', 'Streamlit'],
     en: { name: 'Smart Restaurant Recommender', sub: 'RAG-powered recommendations', desc: 'A team of five built a LangChain system that recommends restaurants from natural-language requests. I owned the data side: the dataset, embeddings, the Chroma vector store and the retriever.', meta: [['Platform', 'Streamlit app'], ['Type', 'University · team of 5'], ['My role', 'Data & retrieval']], cta: 'View on GitHub' },
     ar: { name: 'نظام ترشيح المطاعم الذكي', sub: 'ترشيحات مبنية على RAG', desc: 'بنينا كفريق من خمس طالبات نظام بـ LangChain يرشّح المطاعم من طلبات مكتوبة بلغة طبيعية. كنت مسؤولة عن جهة البيانات: الداتا، والـ Embeddings، وقاعدة Chroma، والـ Retriever.', meta: [['المنصة', 'تطبيق Streamlit'], ['النوع', 'مشروع جامعي · فريق من 5'], ['دوري', 'البيانات والاسترجاع']], cta: 'شوفه على GitHub' } },
@@ -58,8 +58,8 @@ const PROJECTS = [
 ];
 
 const STEPS = {
-  en: [['Start from a real problem', 'I begin with something that actually bothers people — often me first.', 'Two study struggles became an app', 'Maeen'], ['Design before code', 'I sketch the flow and screens first, so building has a clear target.', 'Figma first, then built', 'LAST CALL'], ['Own my part of the team', 'In a team, I take a clear piece and make it solid for everyone else.', 'Data & retrieval, end to end', 'Restaurant Recommender'], ['Ship it so people can try it', 'An idea counts once it’s live and someone can actually use it.', 'Live — and still growing', 'Maeen']],
-  ar: [['أبدأ من مشكلة حقيقية', 'أبدأ بشي يزعج الناس فعلًا، وغالبًا يزعجني أنا قبلهم.', 'مشكلتين في المذاكرة صارت تطبيق', 'مَعين'], ['أصمم قبل ما أبرمج', 'أرسم المسار والشاشات أول، عشان يكون البناء واضح الهدف.', 'Figma أول، بعدين البناء', 'LAST CALL'], ['أتقن جزئي في الفريق', 'في الفريق آخذ جزء واضح وأخليه متين لباقي الفريق.', 'البيانات والاسترجاع كاملة', 'نظام ترشيح المطاعم'], ['أطلقه عشان الناس تجربه', 'الفكرة تحسب لما تكون شغّالة وأحد يقدر يستخدمها.', 'شغّال، ولسا يكبر', 'مَعين']]
+  en: [['Start from a real problem', 'I begin with something that actually bothers people — often me first.', 'Two study struggles became an app', 'Maeen'], ['Design before code', 'I sketch the flow and screens first, so building has a clear target.', 'Figma first, then built', 'LAST CALL'], ['Own my part of the team', 'In a team, I take a clear piece and make it solid for everyone else.', 'Data & retrieval, end to end', 'Restaurant Recommender'], ['Ship it so people can try it', 'An idea counts once it’s live and someone can actually use it.', 'Live — try it yourself', 'Maeen']],
+  ar: [['أبدأ من مشكلة حقيقية', 'أبدأ بشي يزعج الناس فعلًا، وغالبًا يزعجني أنا قبلهم.', 'مشكلتين في المذاكرة صارت تطبيق', 'مَعين'], ['أصمم قبل ما أبرمج', 'أرسم المسار والشاشات أول، عشان يكون البناء واضح الهدف.', 'Figma أول، بعدين البناء', 'LAST CALL'], ['أتقن جزئي في الفريق', 'في الفريق آخذ جزء واضح وأخليه متين لباقي الفريق.', 'البيانات والاسترجاع كاملة', 'نظام ترشيح المطاعم'], ['أطلقه عشان الناس تجربه', 'الفكرة تحسب لما تكون شغّالة وأحد يقدر يستخدمها.', 'شغّال، وتقدر تجربه', 'مَعين']]
 };
 
 const TIMELINE = {
