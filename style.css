@@ -203,8 +203,8 @@ html[lang=ar] .head h2{line-height:1.35}
 .orb svg{width:64px;height:64px}
 
 /* approach */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);position:relative}
-.steps::before{content:"";position:absolute;top:27px;inset-inline-start:28px;inset-inline-end:calc(33.3% + 28px);height:1px;background:linear-gradient(90deg,var(--gold3),var(--line),var(--gold3))}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.steps::before{content:"";position:absolute;top:27px;inset-inline-start:28px;inset-inline-end:calc(25% + 28px);height:1px;background:linear-gradient(90deg,var(--gold3),var(--line),var(--gold3))}
 .step{padding-inline-end:28px;position:relative}
 .step .n{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--gold3);font-family:var(--serif);font-size:20px;color:var(--gold2);position:relative;transition:all .4s}
 .step:hover .n{background:var(--gold);color:#0E0818;box-shadow:0 0 30px rgba(183,148,246,.5)}
