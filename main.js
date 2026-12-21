@@ -98,7 +98,7 @@ function visual(p, L) {
   }
   if (p.id === 'rest') {
     const q = L === 'ar' ? 'أبغى مطعم هادي للعائلة في جدة' : 'A quiet family restaurant in Jeddah';
-    return `<div class="search" aria-hidden="true" dir="${L === 'ar' ? 'rtl' : 'ltr'}"><div class="chrome"><i></i><i></i><i></i></div><div class="in"><span class="q" data-q="${esc(q)}"></span></div>${['#C2521C', '#A8BCCE', '#3DDC97'].map((c, i) => `<div class="res" data-i="${i}"><span class="th" style="background:linear-gradient(135deg,${c},#1a1a24)"></span><span class="ln"><i></i><i></i></span><span class="score">RAG</span></div>`).join('')}<div style="height:14px"></div></div>`;
+    return `<div class="search" aria-hidden="true" dir="${L === 'ar' ? 'rtl' : 'ltr'}"><div class="chrome"><i></i><i></i><i></i></div><div class="in"><span class="q" data-q="${esc(q)}"></span></div>${['#C2521C', '#B794F6', '#3DDC97'].map((c, i) => `<div class="res" data-i="${i}"><span class="th" style="background:linear-gradient(135deg,${c},#1D1430)"></span><span class="ln"><i></i><i></i></span><span class="score">RAG</span></div>`).join('')}<div style="height:14px"></div></div>`;
   }
   return `<div class="icon-visual" aria-hidden="true"><div class="orb" style="color:${p.color};background:radial-gradient(circle,${p.color}22,transparent 70%)">${ICONS[p.icon]}</div></div>`;
 }
@@ -232,9 +232,9 @@ if (matchMedia('(hover:hover)').matches && !reduce) addEventListener('pointermov
     for (const p of pts) {
       p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1;
       const dx = p.x - mouse.x, dy = p.y - mouse.y, d = Math.hypot(dx, dy); if (d < 120) { p.x += dx / d * .8; p.y += dy / d * .8; }
-      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fillStyle = p.g ? 'rgba(190,208,224,.85)' : 'rgba(244,239,230,.45)'; ctx.fill();
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fillStyle = p.g ? 'rgba(183,148,246,.85)' : 'rgba(244,239,230,.45)'; ctx.fill();
     }
-    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) { const a = pts[i], b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y); if (d < 110) { ctx.strokeStyle = `rgba(190,208,224,${.14 * (1 - d / 110)})`; ctx.lineWidth = .6; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); } }
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) { const a = pts[i], b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y); if (d < 110) { ctx.strokeStyle = `rgba(183,148,246,${.14 * (1 - d / 110)})`; ctx.lineWidth = .6; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); } }
     raf = requestAnimationFrame(draw);
   }
   size(); addEventListener('resize', size);
