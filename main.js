@@ -4,16 +4,16 @@ const T = {
     brand: 'Yara Al-Malki', mono: 'Y',
     nav_work: 'Work', nav_approach: 'Approach', nav_about: 'About', nav_certs: 'Certificates', nav_contact: 'Contact', cta_contact: "Let's talk",
     hello: "Hello, I'm", first: 'Yara', last: 'Al-Malki',
-    role_pre: 'Generative AI student —', roles: ['building RAG systems', 'turning slides into lessons', 'designing in Figma', 'shipping real tools'],
+    role_pre: 'Generative AI student —', roles: ['building RAG systems', 'designing in Figma', 'shipping real tools'],
     lead: 'I turn everyday problems into simple AI tools — from the data and the model all the way to the screen people actually use.',
     cta_work: 'See my work', avail: 'Open to Generative AI internships',
-    stats: [['4', 'Projects'], ['8', 'Certificates'], ['1', 'Hackathon'], ['2027', 'Expected graduation']],
-    work_eyebrow: 'Selected work', work_title: 'Things I built', work_intro: 'From hackathon ideas to university team projects — each one started from a real problem.',
+    stats: [['3', 'Projects'], ['8', 'Certificates'], ['1', 'Hackathon'], ['2027', 'Expected graduation']],
+    work_eyebrow: 'Selected work', work_title: 'Things I built', work_intro: 'From university team projects to product design — each one started from a real problem.',
     ap_eyebrow: 'Approach', ap_title: 'How I work', ap_intro: 'Every step comes with a project where I actually did it.',
     ab_eyebrow: 'About', ab_title: 'A little about me',
     ab_big: "I'm Yara — a Generative AI student at Prince Musaid bin Abdulrahman University, based in Jeddah.",
     ab_p1: "I love ideas that start from a real problem — mine, or my city's — and I like to understand every part of what I build: the data, the model and the interface.",
-    ab_p2: 'I learn best by building, so most of what I know comes from hackathons and team projects. Right now I’m developing Maeen and looking for a Generative AI internship.',
+    ab_p2: 'I learn best by building, so most of what I know comes from hackathons and team projects. Right now I’m looking for a Generative AI internship.',
     ce_eyebrow: 'Achievements', ce_title: 'Certificates', ce_intro: 'Tap any certificate to view it in full.',
     co_eyebrow: 'Contact', co_t1: 'From a simple idea', co_t2: 'to a smart tool.', co_p: 'Have an internship, a project or a hackathon in mind? I’d love to hear from you.', co_btn: 'Email me',
     foot: '© 2026 Yara Saeed Al-Malki', foot2: 'Jeddah, Saudi Arabia',
@@ -23,16 +23,16 @@ const T = {
     brand: 'يارا المالكي', mono: 'ي',
     nav_work: 'أعمالي', nav_approach: 'طريقتي', nav_about: 'عني', nav_certs: 'شهاداتي', nav_contact: 'تواصل', cta_contact: 'تواصل معي',
     hello: 'أهلًا، أنا', first: 'يارا', last: 'المالكي',
-    role_pre: 'طالبة ذكاء اصطناعي توليدي —', roles: ['أبني أنظمة RAG', 'أحوّل السلايدات لدروس', 'أصمم في Figma', 'أطلق أدوات حقيقية'],
+    role_pre: 'طالبة ذكاء اصطناعي توليدي —', roles: ['أبني أنظمة RAG', 'أصمم في Figma', 'أطلق أدوات حقيقية'],
     lead: 'أحوّل المشاكل اليومية اللي تزعجنا لأدوات ذكاء اصطناعي بسيطة، من البيانات والنموذج لين الشاشة اللي يستخدمها الناس فعلًا.',
     cta_work: 'شوف أعمالي', avail: 'متاحة لفرص التدريب في الذكاء الاصطناعي التوليدي',
-    stats: [['4', 'مشاريع'], ['8', 'شهادات'], ['1', 'هاكاثون'], ['2027', 'تخرّج متوقع']],
-    work_eyebrow: 'مختارات', work_title: 'أشياء بنيتها', work_intro: 'من أفكار الهاكاثون لمشاريع الجامعة الجماعية، وكل واحد بدأ من مشكلة حقيقية.',
+    stats: [['3', 'مشاريع'], ['8', 'شهادات'], ['1', 'هاكاثون'], ['2027', 'تخرّج متوقع']],
+    work_eyebrow: 'مختارات', work_title: 'أشياء بنيتها', work_intro: 'من مشاريع الجامعة الجماعية لتصميم المنتجات، وكل واحد بدأ من مشكلة حقيقية.',
     ap_eyebrow: 'طريقتي', ap_title: 'كيف أشتغل', ap_intro: 'كل خطوة معها مشروع طبّقتها فيه.',
     ab_eyebrow: 'عني', ab_title: 'شوي عني',
     ab_big: 'أنا يارا، طالبة ذكاء اصطناعي توليدي في جامعة الأمير مساعد بن عبدالرحمن، وساكنة في جدة.',
     ab_p1: 'أحب الأفكار اللي تبدأ من مشكلة حقيقية، سواء كانت مشكلتي أو مشكلة مدينتي، وأحب أفهم كل جزء أبنيه: البيانات والنموذج والواجهة.',
-    ab_p2: 'أتعلّم أكثر شي لما أبني بنفسي، عشان كذا أغلب اللي أعرفه جاني من الهاكاثونات والمشاريع الجماعية. وحاليًا أطوّر مَعين وأدوّر على فرصة تدريب في الذكاء الاصطناعي التوليدي.',
+    ab_p2: 'أتعلّم أكثر شي لما أبني بنفسي، عشان كذا أغلب اللي أعرفه جاني من الهاكاثونات والمشاريع الجماعية. وحاليًا أدوّر على فرصة تدريب في الذكاء الاصطناعي التوليدي.',
     ce_eyebrow: 'إنجازاتي', ce_title: 'شهاداتي', ce_intro: 'اضغط على أي شهادة عشان تشوفها كاملة.',
     co_eyebrow: 'تواصل', co_t1: 'من فكرة بسيطة،', co_t2: 'لأداة ذكية.', co_p: 'عندك فرصة تدريب أو مشروع أو هاكاثون؟ يسعدني أسمع منك.', co_btn: 'راسلني',
     foot: '© 2026 يارا سعيد المالكي', foot2: 'جدة، السعودية',
@@ -43,9 +43,6 @@ const T = {
 const TOOLS = ['LangChain', 'RAG', 'Chroma', 'OpenAI API', 'Hugging Face', 'Python', 'Streamlit', 'Laravel', 'SQLite', 'Figma', 'Lovable', 'Git & GitHub', 'Google Colab', 'Prompt Engineering'];
 
 const PROJECTS = [
-  { id: 'maeen', wide: true, dev: true, link: 'https://maeen-stepwise-study-buddy.lovable.app', stack: ['LLM API', 'Lovable', 'Prompting'],
-    en: { name: 'Maeen', sub: 'A study buddy for lecture slides', desc: 'Upload your slides and Maeen explains them part by part, in simple dialect with real-life examples — then asks you a question before moving on. Built at the Namkn AI Hackathon, and I’m developing it further now.', meta: [['Platform', 'Web app'], ['Type', 'Namkn AI Hackathon 2026'], ['My role', 'Idea & builder']], cta: 'Try Maeen' },
-    ar: { name: 'مَعين', sub: 'رفيق مذاكرة لشرائح المحاضرات', desc: 'ترفع شرائح محاضرتك، ومَعين يشرحها لك جزء جزء باللهجة البسيطة وبأمثلة من الحياة، وبعد كل جزء يسألك سؤال قبل ما يكمّل. بنيته في هاكاثون نمكّن، وجالسة أطوّره الحين.', meta: [['المنصة', 'تطبيق ويب'], ['النوع', 'هاكاثون نمكّن 2026'], ['دوري', 'صاحبة الفكرة والبناء']], cta: 'جرّب مَعين' } },
   { id: 'rest', wide: true, link: 'https://github.com/yarasaeed10/smart-restaurant-recommender', stack: ['LangChain', 'Chroma', 'OpenAI', 'Streamlit'],
     en: { name: 'Smart Restaurant Recommender', sub: 'RAG-powered recommendations', desc: 'A team of five built a LangChain system that recommends restaurants from natural-language requests. I owned the data side: the dataset, embeddings, the Chroma vector store and the retriever.', meta: [['Platform', 'Streamlit app'], ['Type', 'University · team of 5'], ['My role', 'Data & retrieval']], cta: 'View on GitHub' },
     ar: { name: 'نظام ترشيح المطاعم الذكي', sub: 'ترشيحات مبنية على RAG', desc: 'بنينا كفريق من خمس طالبات نظام بـ LangChain يرشّح المطاعم من طلبات مكتوبة بلغة طبيعية. كنت مسؤولة عن جهة البيانات: الداتا، والـ Embeddings، وقاعدة Chroma، والـ Retriever.', meta: [['المنصة', 'تطبيق Streamlit'], ['النوع', 'مشروع جامعي · فريق من 5'], ['دوري', 'البيانات والاسترجاع']], cta: 'شوفه على GitHub' } },
@@ -58,13 +55,13 @@ const PROJECTS = [
 ];
 
 const STEPS = {
-  en: [['Start from a real problem', 'I begin with something that actually bothers people — often me first.', 'Two study struggles became an app', 'Maeen'], ['Design before code', 'I sketch the flow and screens first, so building has a clear target.', 'Figma first, then built', 'LAST CALL'], ['Own my part of the team', 'In a team, I take a clear piece and make it solid for everyone else.', 'Data & retrieval, end to end', 'Restaurant Recommender'], ['Ship it so people can try it', 'An idea counts once it’s live and someone can actually use it.', 'Live — and still growing', 'Maeen']],
-  ar: [['أبدأ من مشكلة حقيقية', 'أبدأ بشي يزعج الناس فعلًا، وغالبًا يزعجني أنا قبلهم.', 'مشكلتين في المذاكرة صارت تطبيق', 'مَعين'], ['أصمم قبل ما أبرمج', 'أرسم المسار والشاشات أول، عشان يكون البناء واضح الهدف.', 'Figma أول، بعدين البناء', 'LAST CALL'], ['أتقن جزئي في الفريق', 'في الفريق آخذ جزء واضح وأخليه متين لباقي الفريق.', 'البيانات والاسترجاع كاملة', 'نظام ترشيح المطاعم'], ['أطلقه عشان الناس تجربه', 'الفكرة تحسب لما تكون شغّالة وأحد يقدر يستخدمها.', 'شغّال، ولسا يكبر', 'مَعين']]
+  en: [['Design before code', 'I sketch the flow and screens first, so building has a clear target.', 'Figma first, then built', 'LAST CALL'], ['Own my part of the team', 'In a team, I take a clear piece and make it solid for everyone else.', 'Data & retrieval, end to end', 'Restaurant Recommender'], ['Learn by building', 'I learn a new tool best by shipping something real with it.', 'Pretrained models, real reviews', 'Sentiment Analyzer']],
+  ar: [['أصمم قبل ما أبرمج', 'أرسم المسار والشاشات أول، عشان يكون البناء واضح الهدف.', 'Figma أول، بعدين البناء', 'LAST CALL'], ['أتقن جزئي في الفريق', 'في الفريق آخذ جزء واضح وأخليه متين لباقي الفريق.', 'البيانات والاسترجاع كاملة', 'نظام ترشيح المطاعم'], ['أتعلّم وأنا أبني', 'أتعلّم أي أداة جديدة أكثر لما أبني فيها شي حقيقي.', 'نماذج جاهزة على تقييمات حقيقية', 'محلل المشاعر']]
 };
 
 const TIMELINE = {
-  en: [['2025', 'Started the Generative AI Diploma', 'Applied College, Prince Musaid bin Abdulrahman University'], ['Jan 2026', 'IBM SkillsBuild learning plan', 'With EYouth — AI agents, LLMs and chatbots'], ['Mar 2026', 'Building Agentic AI Systems', 'SDAIA'], ['2026', 'AWS Certified AI Practitioner path', 'Saudi Digital Academy · AWS'], ['2026', 'Restaurant Recommender & Sentiment Analyzer', 'University team projects'], ['Nov 2026', 'Designed LAST CALL', 'Tarmiz UI/UX program'], ['Dec 2026', 'Built Maeen at the Namkn AI Hackathon', 'Joined the Student Confederation Council (SCC)']],
-  ar: [['2025', 'بدأت دبلوم الذكاء الاصطناعي التوليدي', 'الكلية التطبيقية، جامعة الأمير مساعد بن عبدالرحمن'], ['يناير 2026', 'خطة تعلّم IBM SkillsBuild', 'مع EYouth — الوكلاء والنماذج اللغوية وروبوتات المحادثة'], ['مارس 2026', 'بناء أنظمة وكلاء الذكاء الاصطناعي', 'سدايا'], ['2026', 'مسار AWS Certified AI Practitioner', 'الأكاديمية السعودية الرقمية · AWS'], ['2026', 'نظام ترشيح المطاعم ومحلل المشاعر', 'مشاريع جامعية جماعية'], ['نوفمبر 2026', 'صممت LAST CALL', 'برنامج ترميز لتجربة المستخدم'], ['ديسمبر 2026', 'بنيت مَعين في هاكاثون نمكّن', 'وانضميت للمجلس الطلابي الاتحادي (SCC)']]
+  en: [['2025', 'Started the Generative AI Diploma', 'Applied College, Prince Musaid bin Abdulrahman University'], ['Jan 2026', 'IBM SkillsBuild learning plan', 'With EYouth — AI agents, LLMs and chatbots'], ['Mar 2026', 'Building Agentic AI Systems', 'SDAIA'], ['2026', 'AWS Certified AI Practitioner path', 'Saudi Digital Academy · AWS'], ['2026', 'Restaurant Recommender & Sentiment Analyzer', 'University team projects'], ['Nov 2026', 'Designed LAST CALL', 'Tarmiz UI/UX program'], ['Dec 2026', 'Completed the Namkn AI Hackathon', 'Joined the Student Confederation Council (SCC)']],
+  ar: [['2025', 'بدأت دبلوم الذكاء الاصطناعي التوليدي', 'الكلية التطبيقية، جامعة الأمير مساعد بن عبدالرحمن'], ['يناير 2026', 'خطة تعلّم IBM SkillsBuild', 'مع EYouth — الوكلاء والنماذج اللغوية وروبوتات المحادثة'], ['مارس 2026', 'بناء أنظمة وكلاء الذكاء الاصطناعي', 'سدايا'], ['2026', 'مسار AWS Certified AI Practitioner', 'الأكاديمية السعودية الرقمية · AWS'], ['2026', 'نظام ترشيح المطاعم ومحلل المشاعر', 'مشاريع جامعية جماعية'], ['نوفمبر 2026', 'صممت LAST CALL', 'برنامج ترميز لتجربة المستخدم'], ['ديسمبر 2026', 'أنهيت هاكاثون نمكّن', 'وانضميت للمجلس الطلابي الاتحادي (SCC)']]
 };
 
 const CERTS = [
